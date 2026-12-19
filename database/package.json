@@ -1,0 +1,25 @@
+{
+  "name": "@sheep/database",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/local-pg.ts start",
+    "stop": "tsx src/local-pg.ts stop",
+    "migrate": "tsx src/migrate.ts",
+    "seed": "tsx src/seed.ts",
+    "reset": "tsx src/local-pg.ts start && tsx src/migrate.ts --reset && tsx src/seed.ts",
+    "export:observations": "tsx src/export-observations.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sheep/shared": "*",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

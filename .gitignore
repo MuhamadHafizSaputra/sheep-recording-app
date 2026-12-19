@@ -1,0 +1,29 @@
+# Local PostgreSQL cluster
+.pgdata/
+.pgdata.log
+
+# Dependencies
+node_modules/
+
+# Build & framework caches
+.next/
+.expo/
+dist/
+*.tsbuildinfo
+
+# ESP32 simulator local microSD storage
+.sim-sd/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+deploy/aws/.env.prod
+
+# Generated exports & test reports
+database/exports/
+tests/last-run-report.md
+
+# OS & editor files
+.DS_Store
+Thumbs.db

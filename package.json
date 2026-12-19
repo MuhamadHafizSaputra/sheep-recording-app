@@ -1,0 +1,30 @@
+{
+  "name": "sheep-recording-app",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "database",
+    "backend",
+    "esp32-sim",
+    "tests"
+  ],
+  "scripts": {
+    "db:start": "npm --workspace=@sheep/database run start",
+    "db:stop": "npm --workspace=@sheep/database run stop",
+    "db:migrate": "npm --workspace=@sheep/database run migrate",
+    "db:seed": "npm --workspace=@sheep/database run seed",
+    "db:reset": "npm --workspace=@sheep/database run reset",
+    "dev:backend": "npm --workspace=@sheep/backend run dev",
+    "dev:mobile": "npm --prefix mobile run start",
+    "sim:esp32": "npm --workspace=@sheep/esp32-sim run sim --",
+    "test:acceptance": "npm --workspace=@sheep/tests run test",
+    "typecheck": "npm --workspace=@sheep/shared run typecheck && npm --workspace=@sheep/database run typecheck && npm --workspace=@sheep/backend run typecheck && npm --workspace=@sheep/esp32-sim run typecheck && npm --workspace=@sheep/tests run typecheck",
+    "typecheck:mobile": "npm --prefix mobile run typecheck",
+    "build:backend": "npm --workspace=@sheep/backend run build",
+    "export:observations": "npm --workspace=@sheep/database run export:observations"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

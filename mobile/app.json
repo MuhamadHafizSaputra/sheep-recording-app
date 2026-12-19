@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Pencatatan Domba",
+    "slug": "pencatatan-domba",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "sheeprecording",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#124532"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "id.ac.ugm.sheeprecording"
+    },
+    "android": {
+      "package": "id.ac.ugm.sheeprecording",
+      "adaptiveIcon": {
+        "backgroundColor": "#124532"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
